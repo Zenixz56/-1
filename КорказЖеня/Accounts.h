@@ -9,7 +9,24 @@ extern std::wstring currentStatus;
 extern std::wstring* loginArr;
 extern std::wstring* passArr;
 extern std::wstring* statusArr;
-extern size_t* useridArr;
+extern size_t* useridArr = new size_t[userSize]{ 0,1,2 };
+
+
+
+
+extern size_t maxLogin = 12;
+extern size_t minLogin = 5;
+extern size_t maxPass = 16;
+extern size_t minPass = 6;
+
+extern std::unordered_set<wchar_t> loginSymbols;
+extern std::unordered_set<wchar_t> passSymbols;
+
+void ChangeAccounts();
+void CreateNewAccount();
+
+void CreateSet();
+bool CheckLogin(const std::wstring& login);
 
 #endif // !_ACCOUNTS_HPP_
 
