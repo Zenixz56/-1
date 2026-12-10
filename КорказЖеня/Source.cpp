@@ -10,14 +10,15 @@ int main()
 	_setmode(_fileno(stdin), _O_U16TEXT);
 	_setmode(_fileno(stdout), _O_U16TEXT);
 
-	std::wstring asd = L"abcdefghijklmnop"
+	
 
 	Start();
 	delete[]loginArr;
 	delete[]passArr;
 	delete[]statusArr;
 	delete[]useridArr;
-
+	delete[]fineArr;
+	delete[]awardArr;
 	if (isStorageCreated == true)
 	{
 		delete[]idArr;

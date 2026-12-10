@@ -21,7 +21,7 @@ void Start()
 			}
 			else
 			{
-				std::wcout << L"CURRENT_STATUS_LOGIN_ERROR_";
+				std::wcerr << L"CURRENT_STATUS_LOGIN_ERROR_";
 			}
 		}
 		else
@@ -95,6 +95,7 @@ void SuperAdminMenu()
 		else if (choose == L"2")
 		{
 			ShowStorage();
+			system("pause");
 		}
 		else if (choose == L"3" && sizeSt > 0)
 		{
@@ -104,7 +105,7 @@ void SuperAdminMenu()
 		{
 			RemoveProduct();
 		}
-		else if (choose == L"5" && sizeSt > 0
+		else if (choose == L"5" && sizeSt > 0)
 		{
 			ChangePrice();
 		}

@@ -557,7 +557,48 @@ void ChangeProductName()
 
 void DeleteProduct()
 {
-	// доделать дома
+	std::wstring chooseId, pass;
+
+	while (true)
+	{
+		ShowStorage(5);
+		
+		std::wcout << L"Введите ID товара или\"exit\" для выхода: ";
+		GetLine(chooseId);
+
+		if (chooseId == L"exit" || chooseId == L"Exit")
+		{
+			std::wcout << L"Завершение операции удаления товаров\n\n";
+			system("pause");
+			return;
+		}
+		else if (IsNumber(chooseId))
+		{
+			int id = std::stoi(chooseId) - 1;
+
+			if (id < 0 || id sizeSt - 1)
+			{
+				Err();
+			}
+			else
+			{
+				std::wcout << L"Подтвердите удаление товара: " << nameArr[id] << L"\nВвежите пароль Супер Администратора: ";
+				GetLine(pass);
+
+				if (pass == passArr[0])
+				{
+					std::wcout << L"Удаление товара";
+					for (size_t i = 0; i < 5; i++)
+					{
+						Sleep(1000);
+						std::wcout << L" .";
+
+					}
+					Sleep(700);
+				}
+			}
+		}
+	}
 }
 
 void ChangeStorageLimits()
