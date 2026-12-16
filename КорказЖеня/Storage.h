@@ -14,6 +14,7 @@ extern size_t currentStorageSize;
 extern bool isStorageCreated;
 extern double MaxPrice;
 void CreateStorage(int mode = 0);
+void CreateCustomStorage();
 void ShowStorage(int mode = 0);
 void AddProduct();
 void RemoveProduct();

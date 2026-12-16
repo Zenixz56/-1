@@ -12,12 +12,23 @@ bool IsNumber(const std::wstring& str)
 		Sleep(1600);
 		return false;
 	}
+	int dotCount = 0;
 	for (size_t i = 0; i < str.size(); i++)
 	{
-		if (!std::iswdigit(str[i]))
+		if (str[i] == L'.')
 		{
-			std::wcout << L"Введённые данные некоректны\n";
-			Sleep(1600);
+			dotCount++;
+			if (dotCount > 1 || i == 0 || i == str.size() - 1)
+			{
+				std::wcout << L"Некорректный формат числа!\n";
+				system("pause");
+				return false;
+			}
+		}
+		else if (!std::iswdigit(str[i]))
+		{
+			std::wcout << L"Введённые данные не являются числом!\n";
+			system("pause");
 			return false;
 		}
 	}
@@ -27,13 +38,22 @@ bool IsNotSame(const std::wstring& chooseName, std::wstring* nameArr, size_t nam
 {
 	for (size_t i = 0; i < nameArrSize; i++)
 	{
-		if (size_t i = 0; i < nameArrSize; i++)
+		if (nameArr[i] == chooseName)
 		{
-			if (nameArr[i] == chooseName)
-			{
-				return false;
-			}
+			return false;
 		}
-		return true;
 	}
+	return true;
+	
+}
+int IsNotSame(const int& id, size_t* idArrCheck, size_t sizeArrCheck)
+{
+	for (size_t i = 0; i < sizeArrCheck; i++)
+	{
+		if (idArrCheck[i] - 1 == id)
+		{
+			return i;
+		}
+	}
+	return -1;
 }

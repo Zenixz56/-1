@@ -6,6 +6,7 @@
 #include "Storage.h"
 void Start();
 bool Login();
+bool LogOut();
 void SuperAdminMenu();
 void AdminMenu();
 void UserMenu();

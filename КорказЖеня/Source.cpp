@@ -1,7 +1,8 @@
 #include <io.h>
 #include <fcntl.h>
-#include <iostream>
 #include "AVTORIZATION.h"
+#include <iostream>
+
 
 
 
@@ -13,13 +14,13 @@ int main()
 	
 
 	Start();
-	delete[]loginArr;
-	delete[]passArr;
-	delete[]statusArr;
-	delete[]useridArr;
-	delete[]fineArr;
-	delete[]awardArr;
-	if (isStorageCreated == true)
+	delete[] loginArr;
+	delete[] passArr;
+	delete[] statusArr;
+	delete[] userIdArr;
+	delete[] fineArr;
+	delete[] awardArr;
+	if (isStorageCreated)
 	{
 		delete[]idArr;
 		delete[]nameArr;
